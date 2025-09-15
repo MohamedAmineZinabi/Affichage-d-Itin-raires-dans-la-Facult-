@@ -1,4 +1,4 @@
-# 🚶‍♂️ Application d’Itinéraire dans la Faculté
+# 🚶‍♂️ Application d’Itinéraire dans la Faculté des sciences à Agadir
 
 Cette application permet d’afficher un itinéraire **interactif** entre deux points prédéfinis de la faculté (amphis, départements, bibliothèque, etc.).  
 Elle utilise **Streamlit** pour l’interface, **Folium** pour les cartes, et **OpenRouteService** pour le calcul des trajets piétons.
